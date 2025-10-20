@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>NBA Create-a-Player</title>
+    <link rel="icon" type="image/x-icon" href="/images/favico.png">
+    <link rel="stylesheet" href="style.css">
+    <script src='index.js'></script>
+</head>
+<body onload='init()'>
+
+<div class="logo">
+    <h1 style="font-family:verdana;">NBA Create-a-Player Comp</h1>
+</div>
+
+<p>Create a player and see which real life NBA player they resemble the most!</p>
+<p id='loadingTxt'>Fetching list of players...</p>
+<div class="loader" id='loadingIndicator'></div>
+
+<form>
+<table>
+    <caption>Fill in these values to create a player</caption>
+    <thead>
+      <tr>
+        <th>Position</th>
+        <th>Height</th>
+        <th>Weight</th>
+        <th>Country</th>
+        <th>Draft Year</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><input type="text"  id='inputtedPosition'></td>
+        <td><input type="text"  id='inputtedHeight'></td>
+        <td><input type="text"  id='inputtedWeight'></td>
+        <td><input type="text"  id='inputtedCountry'></td>
+        <td><input type="text"  id='inputtedDraftYear'></td>
+      </tr>
+    </tbody>
+</table>
+<input type="submit" class="button" value="Enter" onclick='Submit(event)'>
+</form>
+
+<div id='resultSection' style='display:none;' class="resultDiv">
+    <p id='resultPlayer'>NAZ REID</p>
+</div>
+
+</body>
+</html>
