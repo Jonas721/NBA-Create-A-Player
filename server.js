@@ -15,23 +15,6 @@ const apiKey = process.env.API_KEY;
 // Serve static files from the "public" folder
 app.use(express.static(path.join(__dirname, 'public')));
 
-// Proxy endpoint for player stats
-app.get('/player-stats', async (req, res) => {
-  const url = `http://b8c40s8.143.198.70.30.sslip.io/api/PlayerDataAdvancedPlayoffs/name/Kyrie Irving`;
-  try {
-    console.log('Fetching player stats from:', url);
-    const response = await fetch(url);
-
-    const text = await response.text();
-    console.log('Raw response:', text);
-
-    const data = await response.json();
-    res.json(data);
-  } catch (err) {
-    console.error('Error fetching player stats:', err);
-    res.status(500).json({ error: '\n\n\nFailed to fetch player stats' });
-  }
-});
 
 // a proxy endpoint to get all players
 app.get('/get-all-players', async (req, res) => {

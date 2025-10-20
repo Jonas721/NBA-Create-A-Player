@@ -4,4 +4,4 @@ This is a website that allows users to describe an NBA player by attributes and 
 It works using BALLDONTLIE's API, so it requires a .env file containing an api key.
 
 ## TO RUN
-Using nodejs in a terminal: $node server.js
+Using nodejs in a terminal: `node server.js`
